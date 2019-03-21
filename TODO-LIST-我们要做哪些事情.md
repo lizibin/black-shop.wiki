@@ -1,4 +1,4 @@
-#后端功能点
+## 后端功能点
 * [x] 基础服务的划分和接口划分
 * [x] SpringBoot+SpringCloud+springCloud Alibaba的Maven整合
 * [x] nacos 注册中心整合和使用
@@ -17,7 +17,7 @@
 
 ***
 
-#部署功能点
+## 部署功能点
 * [ ] 每个可以启动的服务均采用dockerFile进行部署
 * [ ] 服务的自动化部署采用jenkins
 * [ ] 集群部署和监控采用kubernetes+Prometheus
