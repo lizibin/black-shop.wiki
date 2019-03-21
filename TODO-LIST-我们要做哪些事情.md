@@ -1,8 +1,8 @@
 ## 后端功能点
-* [x] 基础服务的划分和接口划分
-* [x] SpringBoot+SpringCloud+springCloud Alibaba的Maven整合
-* [x] nacos 注册中心整合和使用
-* [x] apollo分布式配置中心整合和使用
+* [x] 基础服务的划分和接口划分  [@lizibin](https://github.com/lizibin)
+* [x] SpringBoot+SpringCloud+springCloud Alibaba的Maven整合  [@lizibin](https://github.com/lizibin)
+* [x] nacos 注册中心整合和使用  [@lizibin](https://github.com/lizibin)
+* [x] apollo分布式配置中心整合和使用  [@lizibin](https://github.com/lizibin)
   * [ ] apollo动态数据库配置
   * [ ] apollo动态日志配置
   * [ ] apollo动态路由网关配置
