@@ -14,7 +14,9 @@
 * [ ] spring cloud gateway网关应用
 * [ ] 分布式追踪zipkin+sleuth
 * [ ] 更多功能未完待续。。。
+
 ##部署功能点
-* [√]每个可以启动的服务均采用dockerFile进行部署
+* [ ]每个可以启动的服务均采用dockerFile进行部署
 * [ ]服务的自动化部署采用jenkins
 * [ ]集群部署和监控采用kubernetes+Prometheus
+* [ ] 更多功能未完待续。。
