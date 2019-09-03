@@ -21,7 +21,7 @@
 *** 
 
 ## 部署功能点
-* [x] 每个可以启动的服务均采用dockerFile进行部署
+* [x] 每个可以启动的服务均采用dockerFile进行部署  [@lizibin](https://github.com/lizibin)
 * [ ] 服务的自动化部署采用jenkins
 * [ ] 集群部署和监控采用kubernetes+Prometheus
 * [ ] 更多功能未完待续。
