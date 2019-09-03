@@ -3,8 +3,8 @@
 * [x] 基础服务的划分和接口划分  [@lizibin](https://github.com/lizibin)
 * [x] SpringBoot+SpringCloud+springCloud Alibaba的Maven整合  [@lizibin](https://github.com/lizibin)
 * [x] nacos 注册中心和配置中心的整合和使用  [@lizibin](https://github.com/lizibin)
-* [x] 缓存采用redis进行整合
-* [x] 登录采用spring securty oauth2.0 进行整合
+* [x] 缓存采用redis进行整合  [@lizibin](https://github.com/lizibin)
+* [x] 登录采用spring securty oauth2.0 进行整合  [@lizibin](https://github.com/lizibin)
 * [ ] 搜索采用elasticsearch 进行整合
 * [ ] 消息中间件采用RocketMQ进行整合
 * [ ] Sentinel服务的保护整合和使用
